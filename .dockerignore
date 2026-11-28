@@ -1,0 +1,17 @@
+node_modules
+build
+.git
+.env
+.env.*
+!.env.example
+storage
+tmp
+coverage
+*.log
+
+*.sql
+*.dump
+*.backup
+*.pem
+*.key
+.github
