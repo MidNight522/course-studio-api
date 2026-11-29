@@ -35,4 +35,5 @@ export default await Env.create(new URL('../', import.meta.url), {
   DB_DATABASE: Env.schema.string(),
   DB_SSL: Env.schema.boolean.optional(),
   GEMINI_API_KEY: Env.schema.string(),
+  GEMINI_MODEL: Env.schema.string.optional(),
 })

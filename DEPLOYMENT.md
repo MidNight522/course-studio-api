@@ -51,3 +51,9 @@ logout and the rejection of a revoked token. Check the real AI provider with a s
 Repeat the upload/read check after a restart or redeploy to confirm storage persistence.
 Configure the reverse proxy's trusted IP handling for the selected host before relying on IP rate limits.
 Do not trust arbitrary forwarded headers from the public Internet.
+
+## AI model configuration
+
+Set GEMINI_MODEL to choose a model available to your API project. The default is gemini-3.5-flash-lite.
+Model availability can change; restart the API after updating environment variables.
+Provider errors are mapped to safe messages without logging API keys or lesson content.
